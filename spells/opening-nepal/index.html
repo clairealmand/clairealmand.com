@@ -21,6 +21,7 @@
 <link rel="preload" href="/assets/fonts/EBGaramond.woff2" as="font" type="font/woff2" crossorigin>
 <script>/* Day to night: a visitor's light or dark choice beats their device setting, and sticks between visits. */(function(){var d=document.documentElement,k='ca-theme';try{var t=localStorage.getItem(k);if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}function night(){var t=d.getAttribute('data-theme');return t?t==='dark':!!(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)}function sync(){var n=night();document.querySelectorAll('.theme-toggle').forEach(function(b){b.setAttribute('aria-pressed',n?'true':'false');b.title=n?'Night to day':'Day to night'})}document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.theme-toggle');if(!b)return;var t=night()?'light':'dark';d.setAttribute('data-theme',t);try{localStorage.setItem(k,t)}catch(e){}sync();if(window.gtag)gtag('event','theme_toggle',{theme:t})});document.addEventListener('DOMContentLoaded',sync)})();</script>
 <link rel="stylesheet" href="/assets/style.css?v=20261026b">
+<link rel="stylesheet" href="/assets/case-lab.css?v=20261213a">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -59,7 +60,42 @@
       <p class="lead">Nepali families paid for study abroad by borrowing against land. We came to Kathmandu with a loan that didn't need any, and made sure the whole country heard about it.</p>
       <div class="stats"><div class="stat"><div class="num">4×</div><div class="unit">site traffic from Nepal, year over year</div></div><div class="stat"><div class="num">1,500</div><div class="unit">qualified prospects at our first event, with 1,500 more turned away</div></div><div class="stat"><div class="num">11</div><div class="unit">Nepali news outlets, TV and radio included</div></div></div>
       <div class="short"><p class="kind">In short</p><dl><dt>The problem</dt><dd>MPOWER was unknown in Nepal, and students there assumed an education loan meant putting up family property.</dd><dt>What I did</dt><dd>I set the launch strategy, hired the agency and our in-country market lead, and led with the message students cared about most: no collateral. Then I went on Nepali TV and radio to explain it myself.</dd><dt>The result</dt><dd>Traffic from Nepal grew 4× year over year by February 2026. Our first event drew 1,500 qualified prospects and turned away 1,500 more.</dd></dl></div>
-      <div class="prose">
+      <section class="lab" aria-labelledby="words-h">
+        <div class="lab-head"><h2 id="words-h">Two words changed the question</h2><p>Flip between what families expected and what we told them.</p></div>
+        <div class="flip" data-flip="opening_nepal">
+          <div class="seg-switch" role="group" aria-label="Which message"><button type="button" aria-pressed="true">What families expected</button><button type="button" aria-pressed="false">What we said</button></div>
+          <div class="flip-face"><p class="flip-big">"Put up the family land."<small>How a study-abroad loan worked in Nepal</small></p><p>Banks wanted collateral, so a student's future depended on what their parents owned. A lender from Washington offering anything else sounded too good to be true.</p></div>
+          <div class="flip-face said" hidden><p class="flip-big" lang="ne">बिना धितो<small lang="en">bina dhito, without collateral</small></p><p>MPOWER lends on a student's admission and future earnings. Our agency in Kathmandu named this as the biggest selling point, and I built the whole launch around those two words, in Nepali, everywhere.</p></div>
+        </div>
+      </section>
+      <section class="lab" data-launch="opening_nepal" aria-labelledby="launch-h">
+        <div class="lab-head"><h2 id="launch-h">Watch the launch unfold</h2><p>Press play, or pick a step. The news, the traffic and the summit fill in as you go.</p></div>
+        <div class="launch">
+          <div>
+            <ol class="lab-steps"><li><button type="button"><span class="when">November 2025</span><span class="what">Launch on two words</span><span class="why">Every headline, video title and invitation led with <i>bina dhito</i>. Within a day, five national outlets ran the story.</span></button></li><li><button type="button"><span class="when">TV and radio</span><span class="what">In the studio, in person</span><span class="why">I went into the studios of Kantipur TV, Radio Kantipur and NTV World to answer what families ask: what if I can't pay, and why lend without property?</span></button></li><li><button type="button"><span class="when">February 2026</span><span class="what">Traffic 4×</span><span class="why">Site traffic from Nepal reached four times the level of a year earlier.</span></button></li><li><button type="button"><span class="when">March 2026</span><span class="what">The summit</span><span class="why">Our first event, co-hosted in Kathmandu, filled with 1,500 qualified prospects. We turned away 1,500 more.</span></button></li></ol>
+            <div class="lab-controls"><button type="button" class="play">Play the launch</button><button type="button" class="next">Next step</button></div>
+          </div>
+          <div class="stage" aria-live="polite">
+            <div class="meter">
+              <div class="meter-top"><p>Nepali news outlets covering it</p><span class="meter-num"><span data-outlets>11</span><span style="font-size:.5em"> of 11</span></span></div>
+              <div class="outlets"><a href="https://www.ratopati.com/story/523176/nepali-students-will-get-educational-loans-of-up-to-100000-without-collateral" data-step="0">Ratopati</a><a href="https://nagariknews.nagariknetwork.com/education/nepali-students-will-receive-educational-loans-of-up-to-100-000-without-collateral-54-27.html" data-step="0">Nagarik</a><a href="https://www.edukhabar.com/news/17066" data-step="0">Edukhabar</a><a href="https://english.headlinenepal.com/details/44911" data-step="0">Headline Nepal</a><a href="https://en.himalpress.com/mpower-introduces-no-collateral-education-loans-for-nepali-students/" data-step="0">Himal Press</a><a href="https://bizpati.com/2025/12/186134/" data-step="0">Bizpati</a><a href="https://www.youtube.com/watch?v=8xg1Q6bi6G4" data-step="1">Kantipur TV <span class="t">TV</span></a><a href="https://www.youtube.com/watch?v=DmQm9-0Ua1w" data-step="1">Radio Kantipur <span class="t">radio</span></a><a href="https://www.youtube.com/watch?v=XvrvwdcfmtQ" data-step="1">NTV World <span class="t">TV</span></a><a href="https://www.karobardaily.com/news/357058" data-step="3">Karobar Daily</a><a href="https://www.educastnepal.com/english/education-news/international-education-global-career-summit-2026-concludes-grandly-in-kathmandu/" data-step="3">Educast Nepal</a></div>
+            </div>
+            <div class="meter">
+              <div class="meter-top"><p>Site traffic from Nepal</p><span class="meter-num" data-traffic-num>4×</span></div>
+              <div class="track"><i data-traffic style="--w:100%"></i></div>
+              <p class="track-note">Compared with the same month a year earlier (1×). Ratios only, by design.</p>
+            </div>
+            <div class="meter hall">
+              <div class="meter-top"><p>Our first event, March 2026</p><span class="meter-num" data-hall>1,500</span></div>
+              <div class="dots" role="img" aria-label="Half the dots fill: 1,500 qualified prospects got in, and 1,500 more were turned away. Each dot is 50 people."><i class="in" style="--i:0"></i><i class="in" style="--i:1"></i><i class="in" style="--i:2"></i><i class="in" style="--i:3"></i><i class="in" style="--i:4"></i><i class="in" style="--i:5"></i><i class="in" style="--i:6"></i><i class="in" style="--i:7"></i><i class="in" style="--i:8"></i><i class="in" style="--i:9"></i><i class="in" style="--i:10"></i><i class="in" style="--i:11"></i><i class="in" style="--i:12"></i><i class="in" style="--i:13"></i><i class="in" style="--i:14"></i><i class="in" style="--i:15"></i><i class="in" style="--i:16"></i><i class="in" style="--i:17"></i><i class="in" style="--i:18"></i><i class="in" style="--i:19"></i><i class="in" style="--i:20"></i><i class="in" style="--i:21"></i><i class="in" style="--i:22"></i><i class="in" style="--i:23"></i><i class="in" style="--i:24"></i><i class="in" style="--i:25"></i><i class="in" style="--i:26"></i><i class="in" style="--i:27"></i><i class="in" style="--i:28"></i><i class="in" style="--i:29"></i><i class="out" style="--i:30"></i><i class="out" style="--i:31"></i><i class="out" style="--i:32"></i><i class="out" style="--i:33"></i><i class="out" style="--i:34"></i><i class="out" style="--i:35"></i><i class="out" style="--i:36"></i><i class="out" style="--i:37"></i><i class="out" style="--i:38"></i><i class="out" style="--i:39"></i><i class="out" style="--i:40"></i><i class="out" style="--i:41"></i><i class="out" style="--i:42"></i><i class="out" style="--i:43"></i><i class="out" style="--i:44"></i><i class="out" style="--i:45"></i><i class="out" style="--i:46"></i><i class="out" style="--i:47"></i><i class="out" style="--i:48"></i><i class="out" style="--i:49"></i><i class="out" style="--i:50"></i><i class="out" style="--i:51"></i><i class="out" style="--i:52"></i><i class="out" style="--i:53"></i><i class="out" style="--i:54"></i><i class="out" style="--i:55"></i><i class="out" style="--i:56"></i><i class="out" style="--i:57"></i><i class="out" style="--i:58"></i><i class="out" style="--i:59"></i></div>
+              <p class="grow-key"><span><i class="after"></i>Got in</span><span><i class="hollow"></i>Turned away</span><span>Each dot is 50 people</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <details class="story-more">
+        <summary>Read the whole story</summary>
+        <div class="prose">
 <h2>The problem</h2>
 <p>In Nepal, a loan to study abroad usually starts with the family land. Banks want collateral, so a student's future depends on what their parents own. MPOWER lends on a student's admission and future earnings instead, which was exactly the right offer and completely unknown. Nobody in Kathmandu had heard of a lender from Washington, and "no collateral" sounded too good to be true.</p>
 <h2>The spell</h2>
@@ -68,18 +104,9 @@
 <p>Then came the part I'm proudest of. I sat down with Kantipur TV, Radio Kantipur and NTV World and answered the questions families actually ask: what happens if I can't pay, and why would anyone lend without property? I did every interview in person, in the studio.</p>
 <p>In March 2026 we co-hosted the International Education &amp; Global Career Summit in Kathmandu. I ran a session on building relationships, which ended in a very loud round of Networking Bingo.</p>
 <h2>What happened</h2>
-<figure class="chart grow-chart dots-chart nepal-chart">
-  <p class="grow-key" aria-hidden="true"><span><i></i>A year earlier</span><span><i class="after"></i>February 2026</span></p>
-  <div class="grow-row" role="img" aria-label="Site traffic from Nepal grew 4 times year over year by February 2026."><p class="grow-label">Site traffic from Nepal</p><div class="grow-bars"><i style="--w:25%"></i><i class="after" style="--w:100%"></i></div><p class="grow-val">4×</p></div>
-  <div class="seats">
-    <p class="grow-label">Our first event, March 2026</p>
-    <div class="dots" role="img" aria-label="Half the dots are lit: 1,500 qualified prospects got in, and 1,500 more were turned away."><i class="on" style="--i:0"></i><i class="on" style="--i:1"></i><i class="on" style="--i:2"></i><i class="on" style="--i:3"></i><i class="on" style="--i:4"></i><i class="on" style="--i:5"></i><i class="on" style="--i:6"></i><i class="on" style="--i:7"></i><i class="on" style="--i:8"></i><i class="on" style="--i:9"></i><i class="on" style="--i:10"></i><i class="on" style="--i:11"></i><i class="on" style="--i:12"></i><i class="on" style="--i:13"></i><i class="on" style="--i:14"></i><i class="on" style="--i:15"></i><i class="on" style="--i:16"></i><i class="on" style="--i:17"></i><i class="on" style="--i:18"></i><i class="on" style="--i:19"></i><i class="on" style="--i:20"></i><i class="on" style="--i:21"></i><i class="on" style="--i:22"></i><i class="on" style="--i:23"></i><i class="on" style="--i:24"></i><i class="on" style="--i:25"></i><i class="on" style="--i:26"></i><i class="on" style="--i:27"></i><i class="on" style="--i:28"></i><i class="on" style="--i:29"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i><i class="out"></i></div>
-    <p class="grow-key seats-key" aria-hidden="true"><span><i class="after"></i>1,500 got in</span><span><i class="hollow"></i>1,500 turned away</span></p>
-  </div>
-  <figcaption>Each dot is 50 people. The summit filled to capacity, and as many again were turned away at the door.</figcaption>
-</figure>
 <p>Site traffic from Nepal grew 4× year over year by February 2026. The summit, our first event, drew 1,500 qualified prospects, and we turned away 1,500 more.</p>
-      </div>
+        </div>
+      </details>
       <div class="videos" style="grid-template-columns: minmax(0, 1fr); max-width: 40rem;">
         <figure class="video" data-yt="8xg1Q6bi6G4">
           <button type="button" class="video-play" aria-label="Play: Claire Almand interviewed on Kantipur TV, 34 minutes (loads YouTube)"><img src="/img/speaking/kantipur-tv.jpg" alt="" width="640" height="360" loading="lazy"><span class="play" aria-hidden="true"></span></button>
@@ -90,14 +117,6 @@
         <figure class="wide"><picture><source srcset="/img/speaking/nepal-stage.webp" type="image/webp"><img src="/img/speaking/nepal-stage.jpg" alt="Claire Almand on stage at an education and career summit in Kathmandu" width="1280" height="720" loading="lazy"></picture><figcaption>On stage at the summit in Kathmandu, March 2026.</figcaption></figure>
         <figure><picture><source srcset="/img/spells/himalaya-air.webp" type="image/webp"><img src="/img/spells/himalaya-air.jpg" alt="Snow-covered Himalayan peaks above the clouds, seen from a plane" width="900" height="1200" loading="lazy"></picture><figcaption>The Himalaya from the plane, 2026.</figcaption></figure>
         <figure><picture><source srcset="/img/spells/kathmandu-sunset.webp" type="image/webp"><img src="/img/spells/kathmandu-sunset.jpg" alt="Sunset over the rooftops of Kathmandu" width="900" height="1200" loading="lazy"></picture><figcaption>Sunset over the rooftops of Kathmandu, 2026.</figcaption></figure>
-      </div>
-      <div class="prose">
-<h2>In the news</h2>
-<ul class="spoken">
-<li><b>Launch</b>, November 2025: <a class="text-link" href="https://www.ratopati.com/story/523176/nepali-students-will-get-educational-loans-of-up-to-100000-without-collateral">Ratopati</a> · <a class="text-link" href="https://nagariknews.nagariknetwork.com/education/nepali-students-will-receive-educational-loans-of-up-to-100-000-without-collateral-54-27.html">Nagarik</a> · <a class="text-link" href="https://www.edukhabar.com/news/17066">Edukhabar</a> · <a class="text-link" href="https://english.headlinenepal.com/details/44911">Headline Nepal</a> · <a class="text-link" href="https://en.himalpress.com/mpower-introduces-no-collateral-education-loans-for-nepali-students/">Himal Press</a> · <a class="text-link" href="https://bizpati.com/2025/12/186134/">Bizpati</a></li>
-<li><b>TV and radio</b>: <a class="text-link" href="https://www.youtube.com/watch?v=8xg1Q6bi6G4">Kantipur TV</a> · <a class="text-link" href="https://www.youtube.com/watch?v=DmQm9-0Ua1w">Radio Kantipur</a> · <a class="text-link" href="https://www.youtube.com/watch?v=XvrvwdcfmtQ">NTV World</a></li>
-<li><b>The summit</b>, March 2026: <a class="text-link" href="https://www.karobardaily.com/news/357058">Karobar Daily</a> · <a class="text-link" href="https://www.educastnepal.com/english/education-news/international-education-global-career-summit-2026-concludes-grandly-in-kathmandu/">Educast Nepal</a></li>
-</ul>
       </div>
       <aside class="try"><span class="stamp">Try this at home</span><p>Find the two words your customers already use for what they want, and put them everywhere. Then show up in person, on the channels their parents trust.</p></aside>
       <p class="credit">Launched with our agency and in-country team in Kathmandu. Videos from the Kantipur TV, Radio Kantipur, and NTV World YouTube channels; coverage from the outlets above.</p>
@@ -116,7 +135,7 @@
     </div></div>
   </section>
 </main>
-<script src="/assets/charts.js?v=20261009a" defer></script>
+<script src="/assets/case-lab.js?v=20261213a" defer></script>
 <script>
 document.querySelectorAll('.video[data-yt]').forEach(function (f) {
   f.querySelector('.video-play').addEventListener('click', function () {

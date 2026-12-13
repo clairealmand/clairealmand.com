@@ -1,0 +1,67 @@
+/* Interactive case studies ("case labs"): explore the result instead of reading it. Pilot: Opening Nepal. */
+.lab { display: grid; gap: 1rem; }
+.lab-head { display: grid; gap: 0.35rem; }
+.lab-head h2 { font-size: clamp(1.6rem, 3.4vw, 2.1rem); }
+.lab-head p { margin: 0; color: var(--muted); }
+
+/* The two words: flip between what families expected and what we said */
+.flip { border: 1px solid var(--rule); border-radius: 12px; padding: 1rem 1.1rem; display: grid; gap: 0.9rem; }
+.seg-switch { display: inline-flex; padding: 3px; border: 1px solid var(--rule); border-radius: 999px; gap: 2px; justify-self: start; flex-wrap: wrap; }
+.seg-switch button { font: inherit; font-size: 0.92rem; padding: 0.45rem 0.95rem; border: 0; border-radius: 999px; background: transparent; color: var(--muted); cursor: pointer; }
+.seg-switch button[aria-pressed="true"] { background: var(--accent); color: var(--paper); font-weight: 600; }
+.flip-face { display: grid; gap: 0.35rem; }
+.flip-face[hidden] { display: none; }
+.flip-big { margin: 0; font-family: var(--display); font-size: clamp(2rem, 5.5vw, 3rem); line-height: 1.05; }
+.flip-face.said .flip-big { color: var(--accent-text, var(--accent)); }
+.flip-big small { display: block; font-family: var(--body); font-size: 0.42em; color: var(--muted); letter-spacing: 0.02em; margin-top: 0.3rem; }
+.flip-face p:not(.flip-big) { margin: 0; max-width: 36rem; }
+
+/* The launch, step by step */
+.launch { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 1rem; align-items: start; }
+.lab-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+.lab-steps button { width: 100%; text-align: left; font: inherit; color: inherit; background: transparent; border: 1px solid var(--rule); border-radius: 10px; padding: 0.75rem 0.9rem; cursor: pointer; display: grid; gap: 0.2rem; transition: border-color .2s ease, background-color .2s ease; }
+.lab-steps button:hover { border-color: color-mix(in srgb, var(--accent) 60%, var(--rule)); }
+.lab-steps button[aria-current="step"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+.lab-steps .when { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-text, var(--accent)); }
+.lab-steps .what { font-family: var(--display); font-size: 1.25rem; line-height: 1.15; }
+.lab-steps .why { font-size: 0.92rem; color: var(--muted); display: none; }
+.lab-steps button[aria-current="step"] .why { display: block; }
+.lab-controls { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.25rem; }
+.lab-controls button { font: inherit; font-size: 0.9rem; font-weight: 600; padding: 0.5rem 1rem; border-radius: 999px; cursor: pointer; border: 1px solid currentColor; background: transparent; color: inherit; }
+.lab-controls .play { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+.stage { border: 1px solid var(--rule); border-radius: 12px; padding: 1rem 1.1rem; display: grid; gap: 1.1rem; position: sticky; top: 1rem; }
+.meter { display: grid; gap: 0.4rem; }
+.meter-top { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.meter-top p { margin: 0; font-size: 0.95rem; }
+.meter-num { font-family: var(--display); font-size: 2rem; line-height: 1; color: var(--accent-text, var(--accent)); font-variant-numeric: lining-nums tabular-nums; font-weight: 600; }
+.track { height: 0.9rem; border-radius: 5px; background: color-mix(in srgb, var(--bar-base) 35%, transparent); overflow: hidden; }
+.track i { display: block; height: 100%; width: var(--w, 0%); background: var(--accent); border-radius: 5px; transition: width .9s cubic-bezier(.2,.8,.2,1); }
+.track-note { margin: 0; font-size: 0.8rem; color: var(--muted); }
+
+.outlets { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.outlets a { font-size: 0.82rem; text-decoration: none; padding: 0.25rem 0.6rem; border-radius: 999px; border: 1px solid var(--accent); color: var(--ink); background: color-mix(in srgb, var(--accent) 12%, transparent); transition: all .35s ease; }
+.outlets a:hover { text-decoration: underline; }
+.ready .outlets a:not(.lit) { border: 1px dashed var(--rule); color: var(--muted); background: transparent; pointer-events: none; opacity: 0.55; }
+.outlets a .t { font-size: 0.75em; opacity: 0.75; }
+
+.hall .dots { max-width: none; grid-template-columns: repeat(15, 1fr); gap: 3px; }
+.hall .dots i { transition: background-color .3s ease, transform .3s ease, box-shadow .3s ease; transition-delay: calc(var(--i, 0) * 18ms); }
+.hall .dots i.in { background: var(--accent); }
+.hall .dots i.out { background: transparent; box-shadow: inset 0 0 0 1.5px var(--bar-base); }
+.ready .hall:not(.full) .dots i { background: color-mix(in srgb, var(--bar-base) 35%, transparent); box-shadow: none; transform: scale(0.7); transition-delay: 0s; }
+.hall .grow-key { margin-top: 0.4rem; }
+.hall .grow-key i.hollow { background: transparent; box-shadow: inset 0 0 0 1.5px var(--bar-base); }
+
+.story-more { max-width: 40rem; border-top: 1px solid var(--rule); padding-top: 0.75rem; }
+.story-more summary { cursor: pointer; font-family: var(--display); font-size: 1.3rem; }
+.story-more[open] summary { margin-bottom: 0.75rem; }
+
+@media (max-width: 760px) {
+  .launch { grid-template-columns: minmax(0, 1fr); }
+  .stage { position: static; order: -1; }
+  .hall .dots { grid-template-columns: repeat(12, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .track i, .hall .dots i, .outlets a, .lab-steps button { transition: none; }
+}
