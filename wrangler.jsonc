@@ -17,8 +17,11 @@
   // Sends the form to the inbox in the OWL_TO secret. Needs Email Routing on clairealmand.com
   // with that inbox verified as a destination address.
   "send_email": [{ "name": "OWL" }],
+  // Spam guard: at most 4 owls a minute from one visitor (per Cloudflare location).
+  "ratelimits": [{ "name": "OWL_LIMIT", "namespace_id": "1001", "simple": { "limit": 4, "period": 60 } }],
   // PR preview builds run "wrangler preview", which needs its own copy of the bindings.
   "previews": {
-    "send_email": [{ "name": "OWL" }]
+    "send_email": [{ "name": "OWL" }],
+    "ratelimits": [{ "name": "OWL_LIMIT", "namespace_id": "1001", "simple": { "limit": 4, "period": 60 } }]
   }
 }
