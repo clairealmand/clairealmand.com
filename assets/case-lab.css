@@ -42,14 +42,14 @@
 .outlets { display: flex; flex-wrap: wrap; gap: 0.35rem; }
 .outlets a { font-size: 0.82rem; text-decoration: none; padding: 0.25rem 0.6rem; border-radius: 999px; border: 1px solid var(--accent); color: var(--ink); background: color-mix(in srgb, var(--accent) 12%, transparent); transition: all .35s ease; }
 .outlets a:hover { text-decoration: underline; }
-.ready .outlets a:not(.lit) { border: 1px dashed var(--rule); color: var(--muted); background: transparent; pointer-events: none; opacity: 0.55; }
+.ready .outlets a[data-step]:not(.lit) { border: 1px dashed var(--rule); color: var(--muted); background: transparent; pointer-events: none; opacity: 0.55; }
 .outlets a .t { font-size: 0.75em; opacity: 0.75; }
 
 .hall .dots { max-width: none; grid-template-columns: repeat(15, 1fr); gap: 3px; }
 .hall .dots i { transition: background-color .3s ease, transform .3s ease, box-shadow .3s ease; transition-delay: calc(var(--i, 0) * 18ms); }
 .hall .dots i.in { background: var(--accent); }
 .hall .dots i.out { background: transparent; box-shadow: inset 0 0 0 1.5px var(--bar-base); }
-.ready .hall:not(.full) .dots i { background: color-mix(in srgb, var(--bar-base) 35%, transparent); box-shadow: none; transform: scale(0.7); transition-delay: 0s; }
+.ready [data-fill]:not(.full) .dots i, .ready .dots[data-fill]:not(.full) i { background: color-mix(in srgb, var(--bar-base) 35%, transparent); box-shadow: none; transform: scale(0.7); transition-delay: 0s; }
 .hall .grow-key { margin-top: 0.4rem; }
 .hall .grow-key i.hollow { background: transparent; box-shadow: inset 0 0 0 1.5px var(--bar-base); }
 
@@ -65,3 +65,22 @@
 @media (prefers-reduced-motion: reduce) {
   .track i, .hall .dots i, .outlets a, .lab-steps button { transition: none; }
 }
+
+/* Step-lit notes and pills on the stage (generic) */
+.stage-note { margin: 0; font-size: 0.92rem; padding: 0.55rem 0.8rem; border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); border-radius: 0 8px 8px 0; transition: opacity .4s ease; }
+.ready .stage-note[data-step]:not(.lit) { display: none; }
+.pills { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.pills span { font-size: 0.82rem; padding: 0.25rem 0.6rem; border-radius: 999px; border: 1px solid var(--accent); background: color-mix(in srgb, var(--accent) 12%, transparent); transition: all .35s ease; }
+.ready .pills span[data-step]:not(.lit) { border: 1px dashed var(--rule); background: transparent; color: var(--muted); opacity: 0.55; }
+.meter-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.track.ghost i { background: var(--bar-base); }
+.big-dots .dots { max-width: 22rem; grid-template-columns: repeat(10, 1fr); gap: 5px; }
+.big-dots .dots i { background: color-mix(in srgb, var(--bar-base) 35%, transparent); }
+.big-dots .dots i.on { background: var(--accent); }
+.flip-face.shown .dots i.on { animation: pop .4s ease both; animation-delay: calc(var(--i, 0) * 25ms); }
+@keyframes pop { from { transform: scale(0.4); opacity: 0.3; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .flip-face.shown .dots i.on { animation: none; } }
+.lit-dots .dots i[data-step] { background: var(--accent); }
+.ready .lit-dots .dots i[data-step]:not(.lit) { background: color-mix(in srgb, var(--bar-base) 35%, transparent); }
+.lit-dots .dots i { transition: background-color .3s ease; transition-delay: calc(var(--i, 0) * 20ms); }
+.flip-face .bubble { margin: 0.2rem 0 0.3rem; }
