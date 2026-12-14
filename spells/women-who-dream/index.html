@@ -21,6 +21,7 @@
 <link rel="preload" href="/assets/fonts/EBGaramond.woff2" as="font" type="font/woff2" crossorigin>
 <script>/* Day to night: a visitor's light or dark choice beats their device setting, and sticks between visits. */(function(){var d=document.documentElement,k='ca-theme';try{var t=localStorage.getItem(k);if(t==='light'||t==='dark')d.setAttribute('data-theme',t)}catch(e){}function night(){var t=d.getAttribute('data-theme');return t?t==='dark':!!(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)}function sync(){var n=night();document.querySelectorAll('.theme-toggle').forEach(function(b){b.setAttribute('aria-pressed',n?'true':'false');b.title=n?'Night to day':'Day to night'})}document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.theme-toggle');if(!b)return;var t=night()?'light':'dark';d.setAttribute('data-theme',t);try{localStorage.setItem(k,t)}catch(e){}sync();if(window.gtag)gtag('event','theme_toggle',{theme:t})});document.addEventListener('DOMContentLoaded',sync)})();</script>
 <link rel="stylesheet" href="/assets/style.css?v=20261026b">
+<link rel="stylesheet" href="/assets/case-lab.css?v=20261214a">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -50,7 +51,7 @@
 </head>
 <body class="sub">
 <div class="sky-layer photos" aria-hidden="true"><div class="ph on" style="background-image:url('/img/spells/women-who-dream-sunrise.jpg');background-image:image-set(url('/img/spells/women-who-dream-sunrise.webp') type('image/webp'), url('/img/spells/women-who-dream-sunrise.jpg') type('image/jpeg'))"></div></div>
-<nav class="topbar" aria-label="Site"><div class="wrap"><a class="home" href="/">Claire Almand</a><a href="/cmo/" data-cta="work_nav">Work</a><a href="/journey/">Story</a><a href="/spellbook/">Spellbook</a><a href="/#owl" data-cta="contact_nav">Contact</a><button type="button" class="theme-toggle" aria-label="Day to night" aria-pressed="false" title="Day to night"><svg class="sun" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="moon" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg></button></div></nav>
+<nav class="topbar" aria-label="Site"><div class="wrap"><a class="home" href="/">Claire Almand</a><a href="/cmo/" data-cta="work_nav">Work with me</a><a href="/journey/">Story</a><a href="/spellbook/">Spellbook</a><a href="/#owl" data-cta="contact_nav">Contact</a><button type="button" class="theme-toggle" aria-label="Day to night" aria-pressed="false" title="Day to night"><svg class="sun" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="moon" viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg></button></div></nav>
 <main>
   <article class="ch case" data-key="sunset">
     <div class="wrap"><div class="panel">
@@ -59,20 +60,27 @@
       <p class="lead">The data said women converted better at every stage of the funnel. So we built a campaign for them.</p>
       <div class="stats"><div class="stat"><div class="num">2.4×</div><div class="unit">qualified leads from women, 2025</div></div><div class="stat"><div class="num">2.2×</div><div class="unit">revenue from women, 2025, measured by loan volume</div></div></div>
       <div class="short"><p class="kind">In short</p><dl><dt>The problem</dt><dd>Funnel data showed women converted better than men at every stage, but the marketing spoke to all students as one group.</dd><dt>What I did</dt><dd>I turned the analysis into a campaign, Women Who Dream, and launched it with Shreya Paul, with stories and messages built for women planning to study abroad.</dd><dt>The result</dt><dd>In 2025, qualified leads from women grew 2.4×, and revenue from women grew 2.2×.</dd></dl></div>
-      <div class="prose">
+      <section class="lab" aria-labelledby="women_who_dream-flip-h">
+        <div class="lab-head"><h2 id="women_who_dream-flip-h">Same funnel, two ways to see it</h2><p>Flip between the average and the people inside it.</p></div>
+        <div class="flip" data-flip="women_who_dream"><div class="seg-switch" role="group" aria-label="Which version"><button type="button" aria-pressed="true">The average</button><button type="button" aria-pressed="false">The people inside it</button></div><div class="flip-face"><p class="flip-big">Speak to "students."<small>One message for everyone</small></p><p>Our marketing treated every student as one group, even though the data said otherwise.</p></div><div class="flip-face said" hidden><p class="flip-big">Women Who Dream<small>Built for women planning to study abroad</small></p><p>Women converted better than men at every stage of the funnel. So we built a campaign just for them, with stories and messages made for their plans.</p></div></div>
+      </section>
+      <section class="lab" data-lab="women_who_dream" aria-labelledby="women_who_dream-lab-h">
+        <div class="lab-head"><h2 id="women_who_dream-lab-h">From a pattern in the data to a campaign</h2><p>Press play, or pick a step.</p></div>
+        <div class="launch">
+          <div><ol class="lab-steps"><li><button type="button"><span class="when">The data</span><span class="what">Women converted better, at every stage</span><span class="why">One pattern kept surfacing while I dug through the funnel.</span></button></li><li><button type="button"><span class="when">The idea</span><span class="what">A campaign just for them</span><span class="why">I turned the analysis into a campaign and launched it with Shreya Paul.</span></button></li><li><button type="button"><span class="when">2025</span><span class="what">2.4× leads from women</span><span class="why">Qualified leads from women grew 2.4×.</span></button></li><li><button type="button"><span class="when">2025</span><span class="what">2.2× revenue from women</span><span class="why">Measured by loan volume.</span></button></li><li><button type="button"><span class="when">Later</span><span class="what">Back again, for nursing students</span><span class="why">Part of a broader push to diversify where customers came from.</span></button></li></ol><div class="lab-controls"><button type="button" class="play">Play the story</button><button type="button" class="next">Next step</button></div></div>
+          <div class="stage" aria-live="polite"><p class="stage-note" data-step="0">Every funnel stage: women ahead of men.</p><p class="stage-note" data-step="1">With Shreya Paul and the campaign team.</p><p class="stage-note" data-step="4">The idea had legs.</p><div class="meter"><div class="meter-top"><p>Qualified leads from women (before = 1×)</p><span class="meter-num" data-vals="1,1,2.4,2.4,2.4" data-fmt="x">2.4×</span></div><div class="track"><i data-w="42,42,100,100,100" style="--w:100%"></i></div></div><div class="meter"><div class="meter-top"><p>Revenue from women, by loan volume (before = 1×)</p><span class="meter-num" data-vals="1,1,1,2.2,2.2" data-fmt="x">2.2×</span></div><div class="track"><i data-w="42,42,42,92,92" style="--w:92%"></i></div></div></div>
+        </div>
+      </section>
+      <details class="story-more">
+        <summary>Read the whole story</summary>
+        <div class="prose">
 <h2>The problem</h2>
 <p>Averages hide people. While digging through our funnel data, one pattern kept surfacing: women converted better than men at every single stage. Our marketing didn't reflect that at all. It spoke to "students" as if they were one group.</p>
 <h2>The spell</h2>
 <p>I turned the analysis into a campaign idea and partnered with Shreya Paul on our team to bring it to life. Women Who Dream spoke directly to women planning to study abroad, with stories and messages built for them.</p>
 <p>The idea had legs. We later brought it back to reach nursing students as part of a broader push to diversify where our customers came from.</p>
-<h2>What happened</h2>
-<figure class="chart grow-chart" role="img" aria-label="Qualified leads from women grew 2.4 times and revenue from women grew 2.2 times after Women Who Dream.">
-  <p class="grow-key" aria-hidden="true"><span><i></i>Before the campaign</span><span><i class="after"></i>After, 2025</span></p>
-  <div class="grow-row"><p class="grow-label">Qualified leads from women</p><div class="grow-bars"><i style="--w:41.7%"></i><i class="after" style="--w:100%"></i></div><p class="grow-val">2.4×</p></div>
-  <div class="grow-row"><p class="grow-label">Revenue from women</p><div class="grow-bars"><i style="--w:41.7%"></i><i class="after" style="--w:91.7%"></i></div><p class="grow-val">2.2×</p></div>
-  <figcaption>Each “before” bar is set to 1×, so the bars show growth, not totals. We use loan volume as a proxy for revenue growth in this case study.</figcaption>
-</figure>
-      </div>
+        </div>
+      </details>
       <aside class="try"><span class="stamp">Try this at home</span><p>Split your conversion rates by segment before you split your budget. Your best audience may be sitting quietly inside an average.</p></aside>
       <h2>Watch the campaign</h2>
       <div class="videos" style="grid-template-columns: minmax(0, 1fr); max-width: 40rem;">
@@ -109,7 +117,7 @@ document.querySelectorAll('.video[data-yt]').forEach(function (f) {
   });
 });
 </script>
-<script src="/assets/charts.js?v=20261009a" defer></script>
+<script src="/assets/case-lab.js?v=20261214a" defer></script>
 <footer class="site-foot"><div class="wrap">
     <div class="foot-brand">
       <p class="foot-name">Claire Almand</p>
@@ -117,17 +125,17 @@ document.querySelectorAll('.video[data-yt]').forEach(function (f) {
       <p class="foot-icons"><a class="icon-link" href="https://www.linkedin.com/in/clairealmand/" aria-label="Claire on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a><a class="icon-link" href="https://www.instagram.com/clairethewizard/" aria-label="Claire on Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M7.8 2h8.4A5.8 5.8 0 0 1 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8A5.8 5.8 0 0 1 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2zm4.2 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm5.25-3.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5z"/></svg></a></p>
     </div>
     <nav class="foot-col" aria-label="Work with Claire"><p class="kind">Work together</p><ul>
-      <li><a href="https://rarecraftmarketing.com/">Rarecraft, the firm</a></li>
       <li><a href="/cmo/">CMO for a season</a></li>
+      <li><a href="https://rarecraftmarketing.com/">Rarecraft, the firm</a></li>
+      <li><a href="/guild/">The Guild</a></li>
       <li><a href="/speaking/">Speaking</a></li>
       <li><a href="/#owl" data-cta="footer_owl">Send an owl</a></li>
     </ul></nav>
     <nav class="foot-col" aria-label="Read"><p class="kind">Read</p><ul>
+      <li><a href="/spellbook/?f=spells" data-cta="footer_cases">Case studies</a></li>
       <li><a href="/spellbook/">Spellbook</a></li>
       <li><a href="https://www.linkedin.com/newsletters/7512841718925303808/">Growth Grimoire</a></li>
-      <li></li>
       <li><a href="/journey/">Story</a></li>
-      <li><a href="/guild/">The Guild</a></li>
     </ul></nav>
     <nav class="foot-col" aria-label="Elsewhere"><p class="kind">Elsewhere</p><ul>
       <li><a href="https://fineartamerica.com/profiles/1-claire-almand" data-cta="photos_see_more">Photography</a></li>
