@@ -94,8 +94,6 @@
   // a timeout can't deliver the same owl twice; editing the message starts a new id.
   var owl = document.querySelector('.owl-form');
   if (owl) {
-    var stamp = owl.querySelector('input[name="t"]');
-    if (stamp) stamp.value = String(Date.now());
     var btn = owl.querySelector('button'), status = owl.querySelector('.owl-status'), sending = false, owlId = '';
     var newId = function () { return (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : String(Date.now()) + '-' + Math.random().toString(36).slice(2, 10); };
     var say = function (msg, kind) { status.textContent = msg; status.setAttribute('data-kind', kind || ''); };
@@ -117,10 +115,13 @@
       sending = true; btn.disabled = true; say('Sending…');
       var ctrl = window.AbortController ? new AbortController() : null;
       var timedOut = false;
-      var timer = setTimeout(function () { timedOut = true; if (ctrl) ctrl.abort(); }, 15000);
+      var timer = setTimeout(function () { timedOut = true; if (ctrl) ctrl.abort(); }, 30000);
       var done = function () { clearTimeout(timer); sending = false; btn.disabled = false; };
-      fetch(owl.action, { method: 'POST', body: data, signal: ctrl ? ctrl.signal : undefined })
-        .then(function (r) { return r.json().catch(function () { return { unclear: true }; }); })
+      // The spam guard (signup.js) adds the signed stamp and, when switched on, the Turnstile check.
+      var post = window.owlGuard ? window.owlGuard.send(owl, data, ctrl ? ctrl.signal : undefined)
+        : fetch(owl.action, { method: 'POST', body: data, signal: ctrl ? ctrl.signal : undefined })
+          .then(function (r) { return r.json().catch(function () { return { unclear: true }; }); });
+      post
         .then(function (res) {
           done();
           if (res.ok) {

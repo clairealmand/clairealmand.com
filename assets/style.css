@@ -895,6 +895,7 @@ footer.site-foot ul a:hover, footer.site-foot ul a:focus-visible { color: #FFD27
 .signup .soft { margin: 0; }
 .sub-form { position: relative; display: grid; gap: 0.4rem; }
 .sub-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.owl-check:not(:empty) { margin-top: .75rem; }
 .sub-label { font-size: 0.85rem; color: var(--muted); }
 .sub-row { display: flex; gap: 0.6rem; flex-wrap: wrap; }
 .sub-row input { flex: 1 1 14rem; min-width: 0; font: inherit; font-size: 1rem; color: var(--ink); background: transparent; border: 1px solid var(--rule); border-radius: 999px; padding: 0.7rem 1.1rem; min-height: 44px; }
