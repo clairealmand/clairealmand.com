@@ -1339,5 +1339,3 @@ main[data-view="cases"] section.ch.no-cases { display: none; }
 /* Hero, Dec 2026 clarity round: what this site is, in one line under the intro */
 .hero .site-note { margin: 0; max-width: var(--hero-col, 40rem); font-size: 0.98rem; opacity: 0.9; text-shadow: 0 1px 12px rgba(0,0,0,0.55); }
 .hero .site-note .text-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
-.hero .tag.quote { font-style: italic; border: 0; padding: 0; background: none; box-shadow: none; text-align: left; backdrop-filter: none; -webkit-backdrop-filter: none; }
-.hero .tag.quote { text-align: left !important; text-align-last: auto !important; white-space: normal !important; font-size: 1.05rem !important; }
